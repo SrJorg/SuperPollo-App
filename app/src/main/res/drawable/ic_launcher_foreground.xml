@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono propio de SuperPollo: galpón con un pollito en la puerta. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Galpón -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,52 L54,31 L80,52 L80,80 L28,80 Z" />
+    <!-- Techo -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M24,53 L54,28 L84,53 L80,57 L54,36 L28,57 Z" />
+    <!-- Cresta -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M46,52 a3.6,3.6 0 1,1 7.2,0 a3.6,3.6 0 1,1 -7.2,0 M51,50 a3.8,3.8 0 1,1 7.6,0 a3.8,3.8 0 1,1 -7.6,0 M56,52 a3.6,3.6 0 1,1 7.2,0 a3.6,3.6 0 1,1 -7.2,0" />
+    <!-- Cabeza -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M42,65 a12,12 0 1,1 24,0 a12,12 0 1,1 -24,0" />
+    <!-- Pico -->
+    <path
+        android:fillColor="#E07B00"
+        android:pathData="M64,62 L72,65.5 L64,69 Z" />
+    <!-- Ojo -->
+    <path
+        android:fillColor="#0F1F4B"
+        android:pathData="M56,61.5 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0" />
+</vector>
