@@ -3,7 +3,7 @@
 App Android (Kotlin + Jetpack Compose) para monitorear temperatura y humedad de galpones de pollos,
 con inicio de sesión y cuatro roles: **Operario**, **Supervisor**, **Jefatura** y **Administrador**.
 
-**Integrantes:** _(nombre y apellido estudiante 1)_ · _(nombre y apellido estudiante 2)_ — Equipo N° _
+**Autor:** Jorge Garcia ([SrJorg](https://github.com/SrJorg))
 **Asignatura:** DSY1105 Desarrollo de Aplicaciones Móviles — Evaluación Final Transversal
 
 ## Funcionalidades
@@ -90,5 +90,7 @@ La documentación completa está en el README de la carpeta MICROSERVICIOS.
 - En builds **debug** se permite HTTP (red local). En **release** se exige HTTPS, salvo hacia `superpollo.apiHost`
   (el PC de los microservicios): Gradle genera `network_security_config.xml` con esa IP.
 
-## Flujo de trabajo
-Ramas por funcionalidad y Pull Requests; tablero de tareas en Trello: _(pegar enlace)_.
+## Repositorios y planificación
+- App: https://github.com/SrJorg/SuperPollo-App
+- Microservicios: https://github.com/SrJorg/SuperPollo-Microservicios
+- Tablero Trello: https://trello.com/b/yuysfs6f/superpollo-eft
