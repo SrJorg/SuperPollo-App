@@ -90,6 +90,12 @@ La documentación completa está en el README de la carpeta MICROSERVICIOS.
 - En builds **debug** se permite HTTP (red local). En **release** se exige HTTPS, salvo hacia `superpollo.apiHost`
   (el PC de los microservicios): Gradle genera `network_security_config.xml` con esa IP.
 
+## APK firmado
+- APK: [`app/release/app-release.apk`](app/release/app-release.apk), variante release firmada.
+- Llave: `superpollo.jks`. Se guarda fuera del repositorio, en la carpeta que contiene el proyecto, para no publicar las contraseñas. Se entrega al profesor si la solicita.
+- Cómo se generó: Android Studio → *Build → Generate Signed App Bundle or APK → APK* → se elige `superpollo.jks`, su alias y contraseñas → variante `release`.
+- Antes de generarlo, configurar la IP del PC en `gradle.properties` (`superpollo.apiHost`). La versión release solo permite HTTP hacia esa IP.
+
 ## Repositorios y planificación
 - App: https://github.com/SrJorg/SuperPollo-App
 - Microservicios: https://github.com/SrJorg/SuperPollo-Microservicios
